@@ -1,57 +1,29 @@
 # Alim Al Ayub Ahmed | Academic Wiki
 
-Welcome to the academic and professional documentation of Dr. Alim Al Ayub Ahmed, a researcher, educator, academic editor, and Senior Member of IEEE.
+Welcome to the academic and professional documentation of Dr. Alim Al Ayub Ahmed, a researcher, educator, academic editor and Senior Member of IEEE.
 
-This Wiki provides a structured overview of his academic background, research activities, scholarly publications, editorial contributions, professional recognition, and intellectual property.
+**Official website:** [alimalayubahmed.com](https://alimalayubahmed.com/)
 
-**Official Website:** [alimalayubahmed.com](https://alimalayubahmed.com/)
+## Academic overview
 
----
+He holds a PhD from the University of Rajshahi. His academic career includes university teaching, research, academic administration, curriculum development and institutional quality assurance in Bangladesh and China.
 
-## Academic Overview
+His research interests span accounting, financial reporting, business management, artificial intelligence, digital technologies and educational innovation.
 
-Alim Al Ayub Ahmed holds a PhD from the University of Rajshahi, Bangladesh. His academic career includes university teaching, research, academic administration, curriculum development, and institutional quality assurance in Bangladesh and China.
+## Explore the Wiki
 
-His research interests span accounting, financial reporting, business management, artificial intelligence, digital technologies, and educational innovation.
+- [Academic Biography](https://github.com/alimalayubahmed/alimalayubahmed.github.io/wiki/Academic-Biography)
+- [Education and Academic Career](https://github.com/alimalayubahmed/alimalayubahmed.github.io/wiki/Education-and-Academic-Career)
+- [Research Contributions](https://github.com/alimalayubahmed/alimalayubahmed.github.io/wiki/Research-Contributions)
+- [Selected Publications](https://github.com/alimalayubahmed/alimalayubahmed.github.io/wiki/Selected-Publications)
+- [Academic and Editorial Service](https://github.com/alimalayubahmed/alimalayubahmed.github.io/wiki/Academic-and-Editorial-Service)
+- [Professional Recognition](https://github.com/alimalayubahmed/alimalayubahmed.github.io/wiki/Professional-Recognition)
+- [Intellectual Property](https://github.com/alimalayubahmed/alimalayubahmed.github.io/wiki/Intellectual-Property)
+- [Researcher Identifiers](https://github.com/alimalayubahmed/alimalayubahmed.github.io/wiki/Researcher-Identifiers)
+- [External Links](https://github.com/alimalayubahmed/alimalayubahmed.github.io/wiki/External-Links)
 
-## Research Areas
+## Purpose and scope
 
-- Accounting and Financial Reporting
-- Auditing and Corporate Governance
-- Artificial Intelligence and Machine Learning
-- Digital Transformation and Financial Technologies
-- Business and Management Studies
-- Educational Technology and Higher Education
-- Research Integrity and Academic Publishing
+This Wiki is maintained by Alim Al Ayub Ahmed as a supplement to his official academic website. It is self-authored academic documentation, not an independently edited encyclopedia or third-party academic assessment. Consult linked records for verification.
 
-## Academic and Professional Resources
-
-- [Academic Website](https://alimalayubahmed.com/)
-- [Research](https://alimalayubahmed.com/research/)
-- [Publications](https://alimalayubahmed.com/publications/)
-- [Academic and Editorial Service](https://alimalayubahmed.com/academic-service/)
-- [Contact](https://alimalayubahmed.com/contact/)
-
-## Researcher Profiles and Identifiers
-
-| Platform | Profile |
-|---|---|
-| ORCID | [0000-0003-4836-5423](https://orcid.org/0000-0003-4836-5423) |
-| Google Scholar | [Research Profile](https://scholar.google.com/citations?user=azjOR68AAAAJ) |
-| Scopus | [57218631949](https://www.scopus.com/authid/detail.uri?authorId=57218631949) |
-| Web of Science | [B-2259-2015](https://www.webofscience.com/wos/author/record/B-2259-2015) |
-| OpenAlex | [A5080668718](https://openalex.org/A5080668718) |
-| Rankless | [Author Profile](https://www.rankless.org/authors/alim-al-ayub-ahmed) |
-| ScholarList | [Researcher Profile](https://scholarlist.org/researcher/0000-0003-4836-5423) |
-
-## Purpose of This Wiki
-
-This Wiki serves as a supplementary academic documentation resource, providing organized access to research information, professional activities, and scholarly identifiers.
-
-It is maintained by Alim Al Ayub Ahmed and complements his official academic website. It is not an independently edited encyclopedia or third-party academic assessment.
-
----
-
-**Official Academic Website:** https://alimalayubahmed.com/
-
-*Established: December 2026*
+*Established: December 2026.*
