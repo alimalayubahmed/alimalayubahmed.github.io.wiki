@@ -27,3 +27,7 @@ His research interests span accounting, financial reporting, business management
 This Wiki is maintained by Alim Al Ayub Ahmed as a supplement to his official academic website. It is self-authored academic documentation, not an independently edited encyclopedia or third-party academic assessment. Consult linked records for verification.
 
 *Established: December 2026.*
+
+## Finding source records
+
+Use [Researcher Identifiers](https://github.com/alimalayubahmed/alimalayubahmed.github.io/wiki/Researcher-Identifiers) to locate bibliographic profiles and [Selected Publications](https://github.com/alimalayubahmed/alimalayubahmed.github.io/wiki/Selected-Publications) to explore representative work. The official website remains the primary author-maintained record.

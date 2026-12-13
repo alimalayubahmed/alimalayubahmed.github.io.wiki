@@ -13,3 +13,5 @@
 [Search the UK registered design record](https://www.registered-design.service.gov.uk/find/6533418).
 
 A registered design concerns the appearance of a design. It is not a patent or evidence that the underlying technology has been independently validated.
+
+The registration details above are author-reported. Consult the official register for current legal status and ownership.

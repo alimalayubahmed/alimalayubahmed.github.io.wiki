@@ -18,3 +18,9 @@ Doctoral research: *Compliance of Financial Disclosure in Corporate Annual Repor
 | 2010–2019 | ASA University Bangladesh | Assistant Professor |
 
 Earlier teaching appointments included education and business courses. This chronology is based on the author's own academic record.
+
+## Teaching and academic administration
+
+Teaching areas include financial accounting, management accounting, auditing and accounting information systems. Academic administration has included curriculum development, assessment and quality assurance.
+
+Further details: [Teaching](https://alimalayubahmed.com/teaching/) and [Academic service](https://alimalayubahmed.com/academic-service/).

@@ -10,3 +10,7 @@
 | Rankless | [Author profile](https://www.rankless.org/authors/alim-al-ayub-ahmed) |
 
 Database coverage and citation counts may differ. Consult the original records for current information.
+
+## Identity and record maintenance
+
+These links identify scholarly profiles and are not independent assessments of academic standing. Publication attribution should be checked against original publisher records. No Wikidata identifier is listed until an appropriate item is confirmed.
